@@ -1,0 +1,2 @@
+# SKIPQ
+School app project
