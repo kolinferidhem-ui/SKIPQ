@@ -1,2 +1,0 @@
-# SKIPQ
-School app project
